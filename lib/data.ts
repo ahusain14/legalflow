@@ -150,7 +150,7 @@ export interface Case {
 }
 
 export const lawyers: Lawyer[] = [
-  { id: 'l1', name: 'Aisha Rahman', initials: 'AR', role: 'Managing Partner' },
+  { id: 'l1', name: 'Rehan Husain', initials: 'RH', role: 'Managing Partner' },
   { id: 'l2', name: 'David Okafor', initials: 'DO', role: 'Senior Associate' },
   { id: 'l3', name: 'Priya Nair', initials: 'PN', role: 'Associate' },
   { id: 'l4', name: 'Marcus Webb', initials: 'MW', role: 'Associate' },

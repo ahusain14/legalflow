@@ -21,15 +21,19 @@ const badgeVariants = cva(
   },
 )
 
+type BadgeTone = 'neutral' | 'success' | 'warning' | 'danger' | 'info'
+
 function Badge({
   className,
   variant,
+  tone,
   ...props
-}: React.ComponentProps<'span'> & VariantProps<typeof badgeVariants>) {
+}: React.ComponentProps<'span'> & VariantProps<typeof badgeVariants> & { tone?: BadgeTone }) {
+  const resolvedVariant = variant ?? (tone === 'danger' ? 'destructive' : tone)
   return (
     <span
       data-slot="badge"
-      className={cn(badgeVariants({ variant }), className)}
+      className={cn(badgeVariants({ variant: resolvedVariant }), className)}
       {...props}
     />
   )
